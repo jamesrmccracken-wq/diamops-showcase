@@ -6,6 +6,12 @@ This repository is the **public showcase** — screenshots, validation documenta
 
 **Platform maturity:** 96/100 · **Sentinel status:** 98/100 RELEASE_READY · **Build:** bea3e8a (Post Phase 16)
 
+> **Snapshot note:** The screenshots and scores in this README are from
+> May 2026 (build bea3e8a). The maturity/Sentinel scores are internal
+> automated-validation results and simulated operator journeys, not
+> outcomes from real learners or recruiters. The most recent validation
+> export is dated 2026-08-01 — see [`SENTINEL_LATEST.md`](SENTINEL_LATEST.md).
+
 ---
 
 ## What DiamOps Does
@@ -163,7 +169,7 @@ Five realistic operator archetypes were simulated through complete platform jour
 - Achievement triggers: 29/29 correct across test population (100%)
 - Role affinity primary alignment: 5/5 correct
 - Recruiter proof pages: standalone-readable without DiamOps context
-- Platform RELEASE_READY for operators with any IT background
+- Platform RELEASE_READY in Sentinel validation for operators with an IT background (the no-background archetype scored 27/100 — onboarding support still needed)
 
 ---
 
